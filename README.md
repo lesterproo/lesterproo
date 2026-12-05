@@ -1,70 +1,59 @@
-cd ~/lesterproo
+&#x20;\<div align="center">
 
-cat > README.md <<'EOF'
-<div align="center">
-  <img src="./assets/lesterproo-ascii-portrait.png" alt="Retrato ASCII" width="220">
+\<p>\<sub>PERSONAL PROFILE · CYBERSECURITY\</sub>\</p>
 
-  <h1>lesterproo</h1>
+\<table> \<tr> \<td width="58%" align="left" valign="middle">
 
-  <p><code>Cybersecurity Engineering Student</code></p>
+\<pre>
+\#        #####  #####  #####  #####  ####
+\#
+\#
+\#
+\#
+\#
+\#####    #####  #####    #    #####  #   &#x20;
+\</pre>
 
-  <p>
-    Learning · Experimenting · Building
-  </p>
-</div>
+\<p>\<strong>CYBERSECURITY ENGINEERING\</strong>\</p> \<p>\<sub>STUDENT · SECOND YEAR\</sub>\</p>
+
+\</td> \<td width="42%" align="center" valign="middle"> \<img src="./assets/lesterproo-ascii-portrait.png" width="250" alt="LESTER ASCII portrait"> \</td> \</tr> \</table>
+
+\<p>\<strong>LEARNING · UNDERSTANDING · PROTECTING\</strong>\</p>
+
+\</div>
 
 ---
 
-## Sobre mí
+\<div align="center">
+\<sub>01 — ABOUT\</sub>
+\</div>
 
-Estudiante de segundo año de **Ingeniería en Ciberseguridad**.
+### Sobre mí
 
-Me interesa comprender cómo funcionan los sistemas y las redes, explorar tecnologías y desarrollar soluciones para proteger la infraestructura digital.
+Estudiante de segundo año de Ingeniería en Ciberseguridad.
+
+Me interesa comprender cómo funcionan los sistemas digitales, cómo se comunican las redes y cómo identificar y prevenir amenazas. Mi objetivo es desarrollar una visión integral de la ciberseguridad mediante el aprendizaje y la experimentación.
 
 ### Áreas de interés
 
-- Ciberseguridad y Blue Team.
-- Redes y seguridad de redes.
-- Linux e infraestructura.
-- Inteligencia artificial y modelos locales.
-- Ingeniería de prompts y automatización.
+\<div align="center">
 
-### Herramientas
+`CYBERSECURITY`　 `BLUE TEAM`
 
-| Categoría | Tecnologías |
-|:--|:--|
-| Sistema operativo | Linux · Fedora |
-| IA local | Ollama |
-| Redes | Wireshark · Nmap |
-| Desarrollo | Git · GitHub |
+`NETWORK SECURITY`　 `DIGITAL DEFENSE`
 
-### Enfoque actual
+`ARTIFICIAL INTELLIGENCE`　 `AUTOMATION`
 
-Construir una base técnica sólida en ciberseguridad, redes e infraestructura mediante aprendizaje práctico, experimentación y desarrollo de proyectos.
+\</div>
 
 ---
 
-## About Me
+\<div align="center"> \<sub>02 — PHILOSOPHY\</sub>
 
-Second-year **Cybersecurity Engineering** student.
+**UNDERSTAND THE SYSTEM.**
+**IDENTIFY THE RISK.**
+**PROTECT THE DIGITAL WORLD.**
 
-I'm interested in understanding how systems and networks work, exploring new technologies, and developing solutions to protect digital infrastructure.
+\<sub>LESTER · 2026\</sub>
 
-### Areas of Interest
-
-- Cybersecurity and Blue Team.
-- Networking and network security.
-- Linux and infrastructure.
-- Artificial intelligence and local models.
-- Prompt engineering and automation.
-
-### Current Focus
-
-Building a solid technical foundation in cybersecurity, networking, and infrastructure through hands-on learning, experimentation, and project development.
-
----
-
-<div align="center">
-  <sub>Learning continuously. Building with purpose.</sub>
-</div>
-EOF
+\</div>
