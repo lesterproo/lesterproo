@@ -1,69 +1,77 @@
- <div align="center">
+# `lesterproo`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:0099CC,100:005BCE&height=170&section=header&text=LESTERPROO&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=CYBERSECURITY%20ENGINEERING&descSize=16&descColor=E0F8FF&descAlignY=65" width="100%" />
+\<table> \<tr> \<td width="60%" valign="middle">
 
-</div>
+```text
+┌──────────────────────────────────────┐
+│  USER: lesterproo                    │
+│  STATUS: Learning & Building         │
+│  FIELD: Cybersecurity Engineering    │
+└──────────────────────────────────────┘
+```
 
-<h2 align="center">Sobre mí</h2>
+### Sobre mí
 
-Soy estudiante de la carrera de **Ingeniería en Ciberseguridad**.
+Estudiante de segundo año de **Ingeniería en Ciberseguridad**.
 
-Me interesa la seguridad informática y comprender cómo funcionan los sistemas, las redes y las infraestructuras digitales.
+Me interesa comprender cómo funcionan los sistemas, las redes y las tecnologías que permiten proteger la infraestructura digital.
 
-Me interesa aprender, experimentar y desarrollar conocimientos que me permitan comprender la ciberseguridad desde una perspectiva integral.
+Actualmente estoy explorando:
 
-<h2 align="center">Mis intereses</h2>
+- Ciberseguridad y Blue Team.
+- Redes y seguridad de redes.
+- Inteligencia artificial y modelos locales.
+- Ingeniería de prompts y automatización.
+- Linux y herramientas de seguridad.
 
-- **Ingeniería en Ciberseguridad:** comprender y abordar la seguridad de sistemas, redes e infraestructuras.
-- **Blue Team:** defensa, detección, análisis y respuesta ante amenazas.
-- **Prompt Engineering:** diseño y optimización de instrucciones para aprovechar las capacidades de la inteligencia artificial.
-- **Inteligencia Artificial:** experimentación con modelos locales y herramientas como Ollama.
-- **Redes:** exploración, análisis y comprensión de las comunicaciones y tecnologías de red.
+\</td> \<td width="40%" valign="middle" align="center">
 
-<h2 align="center">Tecnologías y herramientas</h2>
+\<img src="./assets/lesterproo-ascii-portrait.png" width="100%" alt="Retrato ASCII"/>
 
-- **Ollama:** ejecución y experimentación con modelos de inteligencia artificial en local.
-- **Herramientas de red:** análisis, exploración y diagnóstico de redes.
-
-<h2 align="center">Mi enfoque</h2>
-
-Aprender constantemente, experimentar con nuevas tecnologías y desarrollar una visión integral de la ciberseguridad.
+\</td> \</tr> \</table>
 
 ---
 
-<div align="center">
+### Tecnologías y herramientas
 
-<h2>English</h2>
+| Área                    | Herramientas                      |
+| ----------------------- | --------------------------------- |
+| Sistema operativo       | Linux · Fedora                    |
+| Inteligencia artificial | Ollama                            |
+| Redes y seguridad       | Herramientas de análisis de redes |
+| Entorno de trabajo      | Terminal · Git · GitHub           |
 
-**About Me**
+---
 
-I am a student pursuing a degree in **Cybersecurity Engineering**.
+### En qué estoy trabajando
 
-I am passionate about technology, information security and understanding how systems, networks and digital infrastructures work.
+Mi objetivo es desarrollar una base técnica sólida en ciberseguridad, infraestructura, redes e inteligencia artificial, combinando aprendizaje práctico con experimentación.
 
-I enjoy learning, experimenting and developing the knowledge needed to understand cybersecurity from a comprehensive perspective.
+Me interesa construir soluciones, automatizar tareas y comprender los sistemas desde dentro.
 
-**Areas of Interest**
+---
 
-- **Cybersecurity Engineering:** system, network and infrastructure security.
-- **Blue Team:** defense, detection, analysis and incident response.
-- **Prompt Engineering:** designing and optimizing instructions to make the most of artificial intelligence.
-- **Artificial Intelligence:** experimenting with local models and tools such as Ollama.
-- **Networking:** exploring and understanding network technologies and communications.
+### About Me
 
-**Technologies and Tools**
+Second-year **Cybersecurity Engineering** student.
 
-- **Ollama:** running and experimenting with local AI models.
-- **Networking Tools:** network analysis, exploration and diagnostics.
+I'm interested in understanding how systems, networks, and technologies work, and how to protect digital infrastructure.
 
-**My Approach**
+My current areas of interest include:
 
-Continuous learning, experimenting with new technologies and developing a comprehensive understanding of cybersecurity.
+- Cybersecurity and Blue Team.
+- Networking and network security.
+- Artificial intelligence and local models.
+- Prompt engineering and automation.
+- Linux and security tools.
 
-</div>
+### Current Focus
 
-<div align="center">
+Building a solid technical foundation in cybersecurity, infrastructure, networking, and artificial intelligence through hands-on learning and experimentation.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:005BCE,50:0099CC,100:00E5FF&height=100&section=footer" width="100%" />
+---
 
-</div>
+\<p align="center">
+&#x20; \<sub>Learning · Experimenting · Building\</sub>
+\</p>
+
