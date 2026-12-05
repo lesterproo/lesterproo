@@ -1,77 +1,70 @@
-# `lesterproo`
+cd ~/lesterproo
 
-\<table> \<tr> \<td width="60%" valign="middle">
+cat > README.md <<'EOF'
+<div align="center">
+  <img src="./assets/lesterproo-ascii-portrait.png" alt="Retrato ASCII" width="220">
 
-```text
-┌──────────────────────────────────────┐
-│  USER: lesterproo                    │
-│  STATUS: Learning & Building         │
-│  FIELD: Cybersecurity Engineering    │
-└──────────────────────────────────────┘
-```
+  <h1>lesterproo</h1>
 
-### Sobre mí
+  <p><code>Cybersecurity Engineering Student</code></p>
+
+  <p>
+    Learning · Experimenting · Building
+  </p>
+</div>
+
+---
+
+## Sobre mí
 
 Estudiante de segundo año de **Ingeniería en Ciberseguridad**.
 
-Me interesa comprender cómo funcionan los sistemas, las redes y las tecnologías que permiten proteger la infraestructura digital.
+Me interesa comprender cómo funcionan los sistemas y las redes, explorar tecnologías y desarrollar soluciones para proteger la infraestructura digital.
 
-Actualmente estoy explorando:
+### Áreas de interés
 
 - Ciberseguridad y Blue Team.
 - Redes y seguridad de redes.
+- Linux e infraestructura.
 - Inteligencia artificial y modelos locales.
 - Ingeniería de prompts y automatización.
-- Linux y herramientas de seguridad.
 
-\</td> \<td width="40%" valign="middle" align="center">
+### Herramientas
 
-\<img src="./assets/lesterproo-ascii-portrait.png" width="100%" alt="Retrato ASCII"/>
+| Categoría | Tecnologías |
+|:--|:--|
+| Sistema operativo | Linux · Fedora |
+| IA local | Ollama |
+| Redes | Wireshark · Nmap |
+| Desarrollo | Git · GitHub |
 
-\</td> \</tr> \</table>
+### Enfoque actual
 
----
-
-### Tecnologías y herramientas
-
-| Área                    | Herramientas                      |
-| ----------------------- | --------------------------------- |
-| Sistema operativo       | Linux · Fedora                    |
-| Inteligencia artificial | Ollama                            |
-| Redes y seguridad       | Herramientas de análisis de redes |
-| Entorno de trabajo      | Terminal · Git · GitHub           |
+Construir una base técnica sólida en ciberseguridad, redes e infraestructura mediante aprendizaje práctico, experimentación y desarrollo de proyectos.
 
 ---
 
-### En qué estoy trabajando
-
-Mi objetivo es desarrollar una base técnica sólida en ciberseguridad, infraestructura, redes e inteligencia artificial, combinando aprendizaje práctico con experimentación.
-
-Me interesa construir soluciones, automatizar tareas y comprender los sistemas desde dentro.
-
----
-
-### About Me
+## About Me
 
 Second-year **Cybersecurity Engineering** student.
 
-I'm interested in understanding how systems, networks, and technologies work, and how to protect digital infrastructure.
+I'm interested in understanding how systems and networks work, exploring new technologies, and developing solutions to protect digital infrastructure.
 
-My current areas of interest include:
+### Areas of Interest
 
 - Cybersecurity and Blue Team.
 - Networking and network security.
+- Linux and infrastructure.
 - Artificial intelligence and local models.
 - Prompt engineering and automation.
-- Linux and security tools.
 
 ### Current Focus
 
-Building a solid technical foundation in cybersecurity, infrastructure, networking, and artificial intelligence through hands-on learning and experimentation.
+Building a solid technical foundation in cybersecurity, networking, and infrastructure through hands-on learning, experimentation, and project development.
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Learning · Experimenting · Building\</sub>
-\</p>
-
+<div align="center">
+  <sub>Learning continuously. Building with purpose.</sub>
+</div>
+EOF
